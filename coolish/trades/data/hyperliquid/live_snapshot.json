@@ -1,31 +1,31 @@
 {
-  "updatedAt": "2027-01-01T01:28:41.092125Z",
+  "updatedAt": "2027-01-01T22:21:08.592219Z",
   "summary": {
     "user": "0xdae4df7207feb3b350e4284c8efe5f7dac37f637",
-    "fetchedAt": "2027-01-01T01:28:41.092125Z",
-    "fetchedAtMs": 1798766921092,
+    "fetchedAt": "2027-01-01T22:21:08.592219Z",
+    "fetchedAtMs": 1798842068592,
     "archiveCapturedAt": "2026-11-26T08:39:06.603564+00:00",
-    "accountValueUsd": 42910.13,
-    "spotUsdcTotalUsd": 51639.41,
-    "reconstructedAvUsd": 51630.3,
-    "avResidualUsd": -8720.17,
-    "unifiedResidualUsd": 12.1,
-    "hlAllTimeFundingUsd": -5661.39,
-    "btcPos": 2.46557,
-    "reconstructedPos": 2.46557,
+    "accountValueUsd": 41875.94,
+    "spotUsdcTotalUsd": 48466.99,
+    "reconstructedAvUsd": 48452.59,
+    "avResidualUsd": -6576.65,
+    "unifiedResidualUsd": 17.39,
+    "hlAllTimeFundingUsd": -5685.66,
+    "btcPos": 2.51557,
+    "reconstructedPos": 2.51557,
     "posDiffBtc": 0.0,
-    "positionValueUsd": 121291.25,
-    "entryPx": 66502.8,
-    "markPx": 49194.0,
-    "unrealizedPnlUsd": -42676.08,
-    "liquidationPx": 28612.45,
-    "signedLeverage": 2.8266,
+    "positionValueUsd": 120515.93,
+    "entryPx": 66126.1,
+    "markPx": 47908.0,
+    "unrealizedPnlUsd": -45829.16,
+    "liquidationPx": 29010.83,
+    "signedLeverage": 2.8779,
     "cumDepositsUsd": 99999.8,
-    "cumPnlUsd": -57089.67,
-    "openOrdersCount": 13,
+    "cumPnlUsd": -58123.86,
+    "openOrdersCount": 12,
     "totalOrdersCount": 1786,
-    "totalFillsCount": 388,
-    "fundingEventsCount": 9451,
+    "totalFillsCount": 389,
+    "fundingEventsCount": 9472,
     "discontinuities": 0
   },
   "openOrders": [
@@ -36,15 +36,6 @@
       "sz": "0.05",
       "oid": 646104853717,
       "timestamp": 1798667135735,
-      "origSz": "0.05"
-    },
-    {
-      "coin": "BTC",
-      "side": "B",
-      "limitPx": "47555.0",
-      "sz": "0.05",
-      "oid": 646104658529,
-      "timestamp": 1798667115701,
       "origSz": "0.05"
     },
     {
@@ -148,19 +139,6 @@
     }
   ],
   "recentFills": [
-    {
-      "tid": 1020746677060445,
-      "oid": 573102203593,
-      "time": 1791989427229,
-      "side": "B",
-      "px": 81711.0,
-      "sz": 0.05,
-      "closedPnl": 0.0,
-      "fee": 0.612832,
-      "crossed": false,
-      "dir": "Open Long",
-      "posAfter": 1.88557
-    },
     {
       "tid": 115352251563849,
       "oid": 576512742373,
@@ -537,6 +515,19 @@
       "crossed": false,
       "dir": "Close Long",
       "posAfter": 2.46557
+    },
+    {
+      "tid": 679766809332925,
+      "oid": 646104658529,
+      "time": 1798839603669,
+      "side": "B",
+      "px": 47555.0,
+      "sz": 0.05,
+      "closedPnl": 0.0,
+      "fee": 0.356662,
+      "crossed": false,
+      "dir": "Open Long",
+      "posAfter": 2.51557
     }
   ]
 }
